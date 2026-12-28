@@ -1,10 +1,9 @@
 @import "tailwindcss";
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *, [data-theme="true-black"], [data-theme="true-black"] *));
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
-/* Audium Brand Theme — exact tokens from website-kit/theme.css */
+/* Audium Brand Theme — Light & Dark modes */
 :root {
   color-scheme: light;
-  /* Core brand icon colors */
   --audium-slate: #2f586a;
   --audium-coral: #f15d51;
   --audium-cream: #edece8;
@@ -72,33 +71,6 @@
   --color-header-bg: rgba(16, 26, 31, 0.88);
 }
 
-[data-theme="true-black"] {
-  color-scheme: dark;
-  --color-primary: #86b7cc;
-  --color-on-primary: #0f2b37;
-  --color-primary-container: #254857;
-  --color-on-primary-container: #d2e6ef;
-  --color-secondary: #b2cbd5;
-  --color-secondary-container: #1f2b31;
-  --color-on-secondary-container: #d5e5ec;
-  --color-tertiary: #f48d84;
-  --color-tertiary-container: #4a1814;
-  --color-on-tertiary-container: #ffdad6;
-  --color-bg: #000000;
-  --color-surface: #000000;
-  --color-surface-low: #0b0b0b;
-  --color-surface-container: #121212;
-  --color-surface-high: #1a1a1a;
-  --color-surface-highest: #232323;
-  --color-text: #e5e9eb;
-  --color-text-muted: #bcc7cc;
-  --color-border: #2a2a2a;
-  --color-unread: #f15d51;
-  --color-plate-bg: #f2f0eb;
-  --color-plate-ring: rgba(255, 255, 255, 0.14);
-  --color-header-bg: rgba(0, 0, 0, 0.88);
-}
-
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -125,8 +97,7 @@
     text-wrap: balance;
   }
 
-  [data-theme="dark"] body,
-  [data-theme="true-black"] body {
+  [data-theme="dark"] body {
     letter-spacing: 0.005em;
   }
 

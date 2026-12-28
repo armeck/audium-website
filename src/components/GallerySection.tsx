@@ -66,7 +66,7 @@ export function GallerySection() {
               className="text-sm font-semibold"
               style={{ color: 'var(--color-primary)' }}
             >
-              Screenshot gallery
+              Inside the app
             </p>
             <h2
               className="mt-2 font-display font-bold leading-[1.15] tracking-[-0.02em]"
@@ -75,13 +75,13 @@ export function GallerySection() {
                 color: 'var(--color-text)',
               }}
             >
-              Six framed slots ready for real captures.
+              A closer look at Audium.
             </h2>
             <p
               className="mt-3 text-[15.5px] leading-[1.6]"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              Click or drop emulator PNG captures into any frame below to preview how your real app screenshots look across Light, Dark, and True Black themes before adding them to your repository.
+              Real screenshots are coming soon. Click or drop a phone screenshot into any frame below to preview how each screen looks here.
             </p>
           </div>
 
@@ -135,7 +135,7 @@ export function GallerySection() {
                     type="file"
                     accept="image/png,image/jpeg,image/webp"
                     className="sr-only"
-                    aria-label={`Upload preview for ${slot.filename}`}
+                    aria-label={`Upload preview for ${slot.label}`}
                     onChange={(e) => handleFileForSlot(slot.id, e.target.files?.[0])}
                   />
 
@@ -149,7 +149,7 @@ export function GallerySection() {
                       <button
                         type="button"
                         onClick={() => handleClearSlot(slot.id)}
-                        aria-label={`Remove preview for ${slot.filename}`}
+                        aria-label={`Remove preview for ${slot.label}`}
                         className="absolute right-2.5 top-2.5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/70 text-white transition-colors hover:bg-black"
                       >
                         <X className="h-4 w-4" aria-hidden="true" />
@@ -169,7 +169,6 @@ export function GallerySection() {
                           : 'var(--color-border)',
                       }}
                     >
-                      {/* Subtle phone earpiece guide */}
                       <span
                         className="h-1.5 w-14 rounded-full opacity-50"
                         style={{ backgroundColor: 'var(--color-border)' }}
@@ -191,13 +190,13 @@ export function GallerySection() {
                             className="font-display text-[15px] font-semibold"
                             style={{ color: 'var(--color-text)' }}
                           >
-                            {slot.filename}
+                            {slot.label}
                           </p>
                           <p
                             className="mt-1 text-[12.5px]"
                             style={{ color: 'var(--color-text-muted)' }}
                           >
-                            Drop PNG or click to preview
+                            Screenshot coming soon
                           </p>
                         </div>
                       </div>
@@ -206,7 +205,7 @@ export function GallerySection() {
                         className="text-[12px] font-medium"
                         style={{ color: 'var(--color-text-muted)' }}
                       >
-                        Suggested capture · {slot.recommendedTheme}
+                        Click or drop image to preview
                       </p>
                     </button>
                   )}
@@ -224,7 +223,7 @@ export function GallerySection() {
                       className="text-[12px]"
                       style={{ color: 'var(--color-text-muted)' }}
                     >
-                      {slot.recommendedTheme}
+                      {slot.recommendedTheme} look
                     </span>
                   </div>
                   <p

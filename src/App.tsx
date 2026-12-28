@@ -16,7 +16,7 @@ function readInitialTheme(): ThemeMode {
   if (typeof window === 'undefined') return 'light';
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === 'light' || saved === 'dark' || saved === 'true-black') {
+    if (saved === 'light' || saved === 'dark') {
       return saved;
     }
   } catch {

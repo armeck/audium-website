@@ -10,7 +10,7 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
   const [selectedKey, setSelectedKey] = useState(FOLDER_COLORS[6].key);
   const [imgError, setImgError] = useState(false);
 
-  const isDarkSurface = theme === 'dark' || theme === 'true-black';
+  const isDarkSurface = theme === 'dark';
   const selected =
     FOLDER_COLORS.find((swatch) => swatch.key === selectedKey) ?? FOLDER_COLORS[0];
 
@@ -28,14 +28,14 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
     >
       <div className="mx-auto max-w-[1200px] px-6 py-16 lg:px-8 lg:py-24">
         <div className="grid items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Left column: copy, 10 adaptive swatches, and interactive live preview card */}
+          {/* Left column: copy, 10 color swatches, and friendly live preview */}
           <div className="flex flex-col justify-between lg:col-span-7">
             <div>
               <p
                 className="text-sm font-semibold"
                 style={{ color: 'var(--color-primary)' }}
               >
-                Ten topic palettes
+                Ten folder colors
               </p>
               <h2
                 className="mt-2 font-display font-bold leading-[1.15] tracking-[-0.02em]"
@@ -44,19 +44,19 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
                   color: 'var(--color-text)',
                 }}
               >
-                Color-code every topic across light and dark modes.
+                Give every topic its own look.
               </h2>
               <p
                 className="mt-3 max-w-[54ch] text-[15.5px] leading-[1.6]"
                 style={{ color: 'var(--color-text-muted)' }}
               >
-                Every folder palette ships with calibrated tint and container pairings for Light, Dark, and True Black surfaces. Select a swatch to preview how it pairs with Audium&apos;s coral unread badge.
+                Pick a color for News, History, Tech, or anything you love to follow. Each palette stays easy to read whether you prefer a bright daytime screen or a calm dark look.
               </p>
 
               {/* 10 folder color swatch buttons */}
               <div
                 role="radiogroup"
-                aria-label="Folder color swatches"
+                aria-label="Folder colors"
                 className="mt-8 grid grid-cols-2 gap-2.5 sm:grid-cols-5"
               >
                 {FOLDER_COLORS.map((swatch) => {
@@ -96,9 +96,9 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
               </div>
             </div>
 
-            {/* Live selected swatch preview strip */}
+            {/* Friendly folder preview card (no raw hex codes) */}
             <div
-              className="mt-8 flex flex-col justify-between gap-5 rounded-[20px] border p-5 sm:flex-row sm:items-center sm:p-6"
+              className="mt-8 flex flex-col justify-between gap-4 rounded-[20px] border p-5 sm:flex-row sm:items-center sm:p-6"
               style={{
                 backgroundColor: 'var(--color-bg)',
                 borderColor: 'var(--color-border)',
@@ -122,7 +122,7 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
                     <span
                       className="inline-flex h-5 min-w-[20px] items-center justify-center rounded-full px-1.5 tabular-nums text-[11px] font-bold text-white"
                       style={{ backgroundColor: 'var(--color-unread)' }}
-                      aria-label={`${selected.sampleCount} unread episodes`}
+                      aria-label={`${selected.sampleCount} new episodes`}
                     >
                       {selected.sampleCount}
                     </span>
@@ -136,23 +136,16 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
                 </div>
               </div>
 
-              <div
-                className="flex items-center gap-5 tabular-nums text-xs font-medium"
+              <p
+                className="text-[13.5px] font-medium"
                 style={{ color: 'var(--color-text-muted)' }}
               >
-                <div>
-                  <span className="block opacity-75">Tint</span>
-                  <span style={{ color: 'var(--color-text)' }}>{activeTint}</span>
-                </div>
-                <div>
-                  <span className="block opacity-75">Container</span>
-                  <span style={{ color: 'var(--color-text)' }}>{activeContainer}</span>
-                </div>
-              </div>
+                {selected.sampleCount} new episodes waiting
+              </p>
             </div>
           </div>
 
-          {/* Right column: real in-app folder illustration framed as an editorial plate */}
+          {/* Right column: original folder artwork plate */}
           <div className="lg:col-span-5">
             <div
               className="flex h-full flex-col justify-between overflow-hidden rounded-[24px] border p-5 sm:p-6"
@@ -165,7 +158,7 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
                 {!imgError ? (
                   <img
                     src="/assets/audium/illustration_folders.jpg"
-                    alt="Audium in-app illustration of layered teal, sage, and cream podcast folders"
+                    alt="Layered teal, sage, and cream podcast folders illustration"
                     className="h-auto w-full rounded-[16px] object-contain"
                     referrerPolicy="no-referrer"
                     onError={() => setImgError(true)}
@@ -177,7 +170,7 @@ export function FolderColorsSection({ theme }: FolderColorsSectionProps) {
                 )}
               </div>
               <p className="mt-2 text-center text-[12.5px] font-medium text-[#49575D]">
-                Original in-app illustration · Folder library empty state
+                Artwork from inside the Audium app
               </p>
             </div>
           </div>

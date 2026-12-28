@@ -1,4 +1,4 @@
-export type ThemeMode = 'light' | 'dark' | 'true-black';
+export type ThemeMode = 'light' | 'dark';
 
 export interface FolderColorSwatch {
   key: string;
@@ -30,7 +30,7 @@ export interface ScreenshotSlot {
   filename: string;
   label: string;
   caption: string;
-  recommendedTheme: 'Light' | 'Dark' | 'True Black';
+  recommendedTheme: 'Light' | 'Dark';
 }
 
 export interface FaqItem {
@@ -45,20 +45,18 @@ export const AUDIUM_CONTENT = {
   appName: 'Audium',
   tagline: 'Podcasts organized your way — from desk to dashboard.',
   shortDescription:
-    'A calm, clutter-free Android podcast player built around custom color-coded topic folders, offline listening, and native Android Auto support.',
-  platform: 'Android (minSdk 24, targetSdk 37, Android Auto compatible)',
-  status: 'Available on GitHub',
+    'A calm, clutter-free Android podcast player built around color-coded topic folders, effortless offline listening, and Android Auto.',
   hero: {
-    eyebrow: 'Built for Android & Android Auto',
+    eyebrow: 'For Android & Android Auto',
     headline: 'Finally, a podcast player that thinks in folders.',
     subheadline:
-      'Group your favorite shows into custom color-coded topics like News, History, or Tech, pick up where you left off with a clean Home feed, and bring every queue straight to your car.',
-    asset: '/assets/audium/audium_hero_banner.jpg',
+      'Sort your favorite shows into topics like News, History, or Tech, pick up right where you left off, and take every queue with you on the road.',
+    asset: '/src/assets/images/lifestyle_hero_pixel_1798478378235.jpg',
   },
   cta: {
-    primaryLabel: 'Download APK',
+    primaryLabel: 'Download for Android',
     primaryHref: '#download',
-    secondaryLabel: 'Explore Features',
+    secondaryLabel: 'See How It Works',
     secondaryHref: '#features',
   },
   highlights: [
@@ -67,121 +65,121 @@ export const AUDIUM_CONTENT = {
       eyebrow: 'Organization',
       featured: true,
       description:
-        'Organize shows into color-coded folders with 12 icons, 10 distinct color themes, quick-jump pills, and high-contrast coral-red unread badges. Reorder folders anytime to match your routine.',
+        'Group your shows into color-coded folders with 12 icons, 10 color themes, quick-jump buttons, and clear unread counts. Reorder folders anytime to match your day.',
     },
     {
-      title: 'Personalized Home Feed',
+      title: 'Your Daily Home Feed',
       eyebrow: 'Daily Listening',
       featured: true,
       description:
-        'Jump straight into Continue Listening, scan the latest unlistened episodes across every show, and shuffle live podcast recommendations tailored to your folders and subscriptions.',
+        'Jump straight into episodes you already started, see what just dropped across your shows, and shuffle fresh recommendations inspired by the topics you enjoy.',
     },
     {
-      title: 'Android Auto Ready',
+      title: 'Ready for Your Drive',
       eyebrow: 'In the Car',
       description:
-        'Your exact folder order and newest-first queues mirror directly to your car display with a one-tap Mark Listened & Remove control built for effortless driving.',
+        'Your folders appear on your car screen in the exact same order, with newest episodes on top and a one-tap button to mark an episode finished and clear it away.',
     },
     {
-      title: 'Made-to-Order Navigation',
-      eyebrow: 'Ergonomics',
+      title: 'Buttons Set Up Your Way',
+      eyebrow: 'Comfort',
       description:
-        'Customize the bottom bar right in Settings—choose which tabs appear (keep 2 to 5) and reorder them however your thumb prefers. Hidden tabs stay one tap away.',
+        'Customize the bottom bar right inside Settings—keep 2 to 5 tabs visible and arrange them however your thumb prefers. Everything else stays one tap away.',
     },
     {
-      title: 'Material 3 Expressive Playback',
-      eyebrow: 'Craft & Motion',
+      title: 'Smooth, Playful Playback',
+      eyebrow: 'Feel & Polish',
       description:
-        'Enjoy tactile spring animations, morphing play/pause controls, artwork breathing, Predictive Back transitions, and a live squiggly playback scrubber that flattens when paused.',
+        'Enjoy gentle animations, responsive play and pause controls, and a wavy progress bar that moves while you listen and settles flat when you pause.',
     },
     {
-      title: 'Light, Dark, True Black & Dynamic',
+      title: 'Light, Dark & True Black',
       eyebrow: 'Appearance',
       description:
-        'Switch between Match device, Light, Dark, and pure #000000 OLED True Black. Audium ships with its warm cream, slate, and coral icon palette—plus optional Material You wallpaper colors.',
+        'In the app, switch between Light, Dark, or a pure True Black mode made for late-night OLED screens—or let Audium match your phone’s wallpaper colors automatically.',
     },
     {
-      title: 'Offline Downloads & OPML',
-      eyebrow: 'Portability',
+      title: 'Made for Offline Listening',
+      eyebrow: 'Travel & Commutes',
       description:
-        'Download episodes for flights and commutes, enable Wi-Fi auto-download globally or per folder, auto-clear played files, and import/export full OPML libraries with folder groupings preserved.',
+        'Save episodes for flights and dead zones, download new ones automatically on Wi-Fi, clear out finished files in one tap, and bring your whole show list with you.',
     },
     {
-      title: 'Discover & Preview First',
-      eyebrow: 'Search & Feeds',
+      title: 'Preview Before You Follow',
+      eyebrow: 'Discovery',
       description:
-        'Search the podcast directory or paste any direct RSS URL (including private feeds). Tap any search result to inspect its full description and recent episodes before subscribing.',
+        'Search for any show or paste a private subscriber feed link. Open any result to read the description and browse recent episodes before hitting follow.',
     },
   ] as FeatureHighlight[],
   screens: [
     {
       tab: 'Home',
       summary:
-        'Continue Listening queue with live squiggly progress, personalized podcast suggestions with Shuffle, and latest unlistened episodes.',
+        'Pick up where you paused, check out fresh show suggestions, and catch the newest unlistened episodes all in one calm screen.',
       detailPoints: [
-        'Resume in-progress episodes with one tap',
-        'Shuffle directory suggestions tailored to your folders',
-        'Scan newest unlistened releases across every show',
+        'Resume episodes you started with a single tap',
+        'Shuffle new podcast suggestions based on your folders',
+        'Browse recent releases without digging through every show',
       ],
     },
     {
       tab: 'Folders',
       summary:
-        'Quick-jump colored folder strip, custom topic shelves with coral-red unread badges, drag-free reorder mode, and automatic Unfiled grouping.',
+        'Quickly jump between your color-coded topics, spot new episodes at a glance, and reorder your shelves anytime.',
       detailPoints: [
-        'Assign 12 icons and 10 color palettes per topic',
-        'High-contrast coral unread counts update live',
-        'Drag-free reorder controls keep exact order synced to Android Auto',
+        'Choose from 12 icons and 10 color palettes for each topic',
+        'Unread counts highlight shows with fresh episodes',
+        'Folder order stays identical when you connect to your car',
       ],
     },
     {
       tab: 'Discover',
       summary:
-        'Fast directory search with topic pills, live RSS preview sheet before subscribing, direct RSS URL entry, and OPML import.',
+        'Find your next favorite listen by topic, preview recent episodes before following, or paste a private feed link.',
       detailPoints: [
-        'Inspect episode lists and show notes before following',
-        'Paste direct or private Patreon RSS feed links',
-        'Import OPML libraries with folder categories preserved',
+        'Read full show notes and sample episodes before subscribing',
+        'Add private member feeds, like Patreon shows, in seconds',
+        'Bring over your existing library from another podcast app',
       ],
     },
     {
       tab: 'Shows',
       summary:
-        'Switch smoothly between List and adaptive Grid views, see unread counts and colored folder tags at a glance, and long-press to assign folders.',
+        'Switch between a tidy list or cover-art grid, see unread counts clearly, and press and hold any show to move it between folders.',
       detailPoints: [
-        'Toggle List or adaptive artwork Grid layout',
-        'Quickly filter shows by unread activity or topic',
-        'Long-press any show to reassign its folder immediately',
+        'Choose a compact list or big cover artwork grid',
+        'See which folder each show belongs to right away',
+        'Reorganize shows effortlessly with a quick press and hold',
       ],
     },
     {
       tab: 'Downloads',
       summary:
-        'Dedicated offline storage overview showing active downloads, total size, and one-tap Clear Played cleanup.',
+        'See everything saved for offline listening, check how much space it uses, and clean up finished episodes in one tap.',
       detailPoints: [
-        'Track active downloads and total local footprint',
-        'Configure Wi-Fi auto-download globally or per folder',
-        'Remove listened files in one tap with Clear Played',
+        'Keep tabs on saved episodes and total storage used',
+        'Automatically download new episodes on Wi-Fi by folder',
+        'Free up space fast with one-tap cleanup for played shows',
       ],
     },
   ] as ScreenTab[],
   privacyAndSpecs: {
     accountRequired: false,
     trackingOrAds: false,
-    opmlSupport: 'Full import and export preserving folder structure',
-    androidAuto: 'Native Media3 MediaLibraryService integration',
+    opmlSupport: 'Easy import & export (OPML)',
+    androidAuto: 'Works with Android Auto',
     permissionsUsed: [
       {
-        name: 'INTERNET & ACCESS_NETWORK_STATE',
-        purpose: 'Fetching RSS feeds, podcast artwork, and audio episodes.',
+        name: 'Internet access',
+        purpose: 'Used only to check for new episodes, load cover art, and stream or download audio.',
       },
       {
-        name: 'FOREGROUND_SERVICE_MEDIA_PLAYBACK',
-        purpose: 'Reliable background audio playback and Android Auto control.',
+        name: 'Background audio',
+        purpose: 'Keeps episodes playing smoothly when your screen is off or you switch apps.',
       },
       {
-        name: 'POST_NOTIFICATIONS',
-        purpose: 'Playback and download notifications on Android 13+.',
+        name: 'Notifications',
+        purpose: 'Shows playback controls and download progress right from your shade and lock screen.',
       },
     ],
     noBroadStoragePermission: true,
@@ -189,34 +187,34 @@ export const AUDIUM_CONTENT = {
   },
   faq: [
     {
-      question: 'Do I need an account to use Audium?',
+      question: 'Do I need to create an account?',
       answer:
-        'No. Your subscriptions, custom folders, listening progress, and settings live locally on your device—no login, no cloud lock-in.',
+        'No. Your followed shows, folders, playback progress, and settings all stay privately on your phone—no sign-ups or passwords required.',
     },
     {
-      question: 'Can I bring my subscriptions from another podcast app?',
+      question: 'Can I bring my shows over from another podcast app?',
       answer:
-        'Yes. Export an OPML file from your current podcast app and import it in Settings or Discover. Audium imports every feed and preserves your folder categories.',
+        'Yes. Most podcast apps let you export your show list (as an OPML file). Import it in Audium and your subscriptions—and even your folders—come right along.',
     },
     {
-      question: 'Does it support private or Patreon RSS feeds?',
+      question: 'Does it work with private or Patreon podcasts?',
       answer:
-        'Yes. Tap RSS URL in Discover to paste any direct podcast feed link.',
+        'Yes. Just paste your private member feed link in the Discover tab and Audium treats it like any other show.',
     },
     {
-      question: 'How does Android Auto work?',
+      question: 'How does it work with Android Auto?',
       answer:
-        'Connect your phone to Android Auto and Audium automatically exposes your custom folders in the exact order you arranged them, with newest-first unlistened episodes and one-tap Mark Listened & Remove.',
+        'When you connect your phone in the car, your folders show up in the exact same order you set on your phone, with your newest episodes first and one-tap controls to mark finished episodes done.',
     },
     {
-      question: 'Are recommendations powered by tracking or an AI cloud account?',
+      question: 'Does Audium track what I listen to?',
       answer:
-        'No. Suggestions are queried directly from the public podcast directory using keywords from your local folder names and subscribed shows—filtering out feeds you already follow.',
+        'Never. There are no ads and no tracking. Even podcast recommendations are found privately using the names of the folders and shows already on your phone.',
     },
     {
-      question: 'Does Audium have an OLED True Black mode?',
+      question: 'Does the app have a dark or pure black mode?',
       answer:
-        'Yes. Pick Match device, Light, Dark, or True Black (#000000) in Settings → Appearance, and toggle Material You wallpaper colors on or off anytime.',
+        'Yes. Inside the app you can choose Light, Dark, Match your phone, or a pure True Black mode that looks great at night and saves battery on OLED screens.',
     },
   ] as FaqItem[],
 };
@@ -224,7 +222,7 @@ export const AUDIUM_CONTENT = {
 export const FOLDER_COLORS: FolderColorSwatch[] = [
   {
     key: 'default',
-    label: 'Theme',
+    label: 'Slate',
     lightTint: '#2F586A',
     lightContainer: '#CFE3EC',
     darkTint: '#86B7CC',
@@ -262,7 +260,7 @@ export const FOLDER_COLORS: FolderColorSwatch[] = [
     lightContainer: '#FFF1C2',
     darkTint: '#FFD54F',
     darkContainer: '#46350C',
-    sampleTopic: 'Economics',
+    sampleTopic: 'Money',
     sampleCount: 2,
     sampleShow: 'Market Notes',
   },
@@ -297,7 +295,7 @@ export const FOLDER_COLORS: FolderColorSwatch[] = [
     darkContainer: '#152E52',
     sampleTopic: 'Tech',
     sampleCount: 9,
-    sampleShow: 'Systems Weekly',
+    sampleShow: 'Everyday Tech',
   },
   {
     key: 'indigo',
@@ -306,7 +304,7 @@ export const FOLDER_COLORS: FolderColorSwatch[] = [
     lightContainer: '#E0E5FF',
     darkTint: '#9FA8DA',
     darkContainer: '#202752',
-    sampleTopic: 'Longform',
+    sampleTopic: 'Deep Dives',
     sampleCount: 2,
     sampleShow: 'Night Essay',
   },
@@ -339,48 +337,47 @@ export const SCREENSHOT_SLOTS: ScreenshotSlot[] = [
     id: 'home',
     filename: 'home.png',
     label: 'Home Feed',
-    caption: 'Continue Listening queue, live squiggly progress, and suggestions.',
+    caption: 'Jump back into what you were listening to and see new arrivals.',
     recommendedTheme: 'Light',
   },
   {
     id: 'folders',
     filename: 'folders.png',
     label: 'Topic Folders',
-    caption: 'Quick-jump strip, custom color shelves, and coral unread badges.',
+    caption: 'Your color-coded shelves with clear unread episode counts.',
     recommendedTheme: 'Light',
   },
   {
     id: 'player_dark',
     filename: 'player_dark.png',
     label: 'Now Playing',
-    caption: 'Expressive play/pause morphing and live squiggly scrubber in dark mode.',
+    caption: 'Clean artwork, big controls, and a wavy progress bar.',
     recommendedTheme: 'Dark',
   },
   {
     id: 'shows_grid',
     filename: 'shows_grid.png',
     label: 'Shows Grid',
-    caption: 'Adaptive cover grid with unread counts and folder color markers.',
+    caption: 'Browse all your followed shows with cover art front and center.',
     recommendedTheme: 'Light',
   },
   {
     id: 'discover_preview',
     filename: 'discover_preview.png',
     label: 'Discover Preview',
-    caption: 'RSS preview sheet showing show description and recent episodes.',
+    caption: 'Check out a show and listen in before you decide to follow.',
     recommendedTheme: 'Dark',
   },
   {
     id: 'settings_nav',
     filename: 'settings_nav.png',
-    label: 'Navigation Settings',
-    caption: 'Bottom tab customization, Appearance mode, and OPML controls.',
-    recommendedTheme: 'True Black',
+    label: 'Personalize',
+    caption: 'Choose your tabs, pick a look, and move your show list over.',
+    recommendedTheme: 'Dark',
   },
 ];
 
-export const THEME_OPTIONS: { id: ThemeMode; label: string; bgHex: string; surfaceLabel: string }[] = [
-  { id: 'light', label: 'Light', bgHex: '#F6F5F1', surfaceLabel: 'Warm Cream' },
-  { id: 'dark', label: 'Dark', bgHex: '#101A1F', surfaceLabel: 'Deep Slate' },
-  { id: 'true-black', label: 'True Black', bgHex: '#000000', surfaceLabel: 'OLED Black' },
+export const THEME_OPTIONS: { id: ThemeMode; label: string }[] = [
+  { id: 'light', label: 'Light' },
+  { id: 'dark', label: 'Dark' },
 ];

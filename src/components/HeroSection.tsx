@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Monitor, Moon, Sun, ArrowRight } from 'lucide-react';
+import { Moon, Sun, ArrowRight } from 'lucide-react';
 import { AUDIUM_CONTENT, THEME_OPTIONS, type ThemeMode } from '../data/audium';
 
 interface HeroSectionProps {
@@ -10,26 +10,20 @@ interface HeroSectionProps {
 export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
   const [bannerError, setBannerError] = useState(false);
 
-  const activeThemeMeta = THEME_OPTIONS.find((item) => item.id === theme) ?? THEME_OPTIONS[0];
-
   return (
     <section id="top" className="mx-auto max-w-[1200px] px-6 pb-16 pt-8 lg:px-8 lg:pb-24 lg:pt-10">
-      {/* Compact theme preview toolbar */}
+      {/* Compact Light / Dark toggle toolbar */}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
         <p
           className="text-sm font-medium"
           style={{ color: 'var(--color-text-muted)' }}
         >
-          <span>{AUDIUM_CONTENT.hero.eyebrow}</span>
-          <span aria-hidden="true" className="mx-2 opacity-60">
-            ·
-          </span>
-          <span>{AUDIUM_CONTENT.status}</span>
+          {AUDIUM_CONTENT.hero.eyebrow}
         </p>
 
         <div
           role="group"
-          aria-label="Preview Audium themes"
+          aria-label="Choose page appearance"
           className="inline-flex items-center gap-1 rounded-[14px] border p-1"
           style={{
             backgroundColor: 'var(--color-surface-low)',
@@ -38,15 +32,14 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
         >
           {THEME_OPTIONS.map((option) => {
             const active = theme === option.id;
-            const Icon =
-              option.id === 'light' ? Sun : option.id === 'dark' ? Moon : Monitor;
+            const Icon = option.id === 'light' ? Sun : Moon;
             return (
               <button
                 key={option.id}
                 type="button"
                 onClick={() => onThemeChange(option.id)}
                 aria-pressed={active}
-                className="inline-flex min-h-[36px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[10px] px-3 py-1.5 text-xs font-semibold transition-all duration-150"
+                className="inline-flex min-h-[36px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[10px] px-3.5 py-1.5 text-xs font-semibold transition-all duration-150"
                 style={{
                   backgroundColor: active ? 'var(--color-primary)' : 'transparent',
                   color: active ? 'var(--color-on-primary)' : 'var(--color-text-muted)',
@@ -60,11 +53,11 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
         </div>
       </div>
 
-      {/* Dominant 16:9 hero banner frame */}
+      {/* Dominant 16:9 lifestyle hero banner */}
       <div
         className="relative overflow-hidden rounded-[24px] border sm:rounded-[32px]"
         style={{
-          backgroundColor: '#2F586A',
+          backgroundColor: '#24343B',
           borderColor: 'var(--color-border)',
         }}
       >
@@ -72,8 +65,8 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
           {!bannerError ? (
             <img
               src={AUDIUM_CONTENT.hero.asset}
-              alt="Audium stacked warm cream podcast folders surrounded by concentric coral broadcast waves on a deep slate background"
-              className="h-full w-full object-cover object-[78%_center] sm:object-right"
+              alt="Listener wearing wireless earbuds and smiling over morning coffee while browsing podcasts on his phone"
+              className="h-full w-full object-cover object-[76%_24%] sm:object-right"
               referrerPolicy="no-referrer"
               onError={() => setBannerError(true)}
             />
@@ -82,33 +75,33 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
               className="h-full w-full"
               style={{
                 background:
-                  'radial-gradient(circle at 75% 50%, rgba(241,93,81,0.32) 0%, rgba(47,88,106,0.96) 55%, #1F3D4B 100%)',
+                  'radial-gradient(circle at 75% 50%, rgba(241,93,81,0.28) 0%, rgba(47,88,106,0.96) 55%, #1F3D4B 100%)',
               }}
             />
           )}
 
-          {/* Measured contrast scrim for crisp copy legibility on every viewport */}
+          {/* Measured contrast scrim so headline reads crisply against the sunlit kitchen */}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0"
             style={{
               background:
-                'linear-gradient(95deg, rgba(22,42,52,0.94) 0%, rgba(31,58,70,0.82) 48%, rgba(47,88,106,0.18) 80%, rgba(47,88,106,0.04) 100%)',
+                'linear-gradient(95deg, rgba(20,34,40,0.94) 0%, rgba(24,42,50,0.84) 42%, rgba(24,42,50,0.18) 70%, rgba(24,42,50,0.02) 100%)',
             }}
           />
 
-          {/* Mobile bottom contrast layer so headline reads cleanly over vertical crop */}
+          {/* Mobile bottom contrast layer */}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 sm:hidden"
             style={{
               background:
-                'linear-gradient(180deg, rgba(22,42,52,0.35) 0%, rgba(22,42,52,0.88) 45%, rgba(22,42,52,0.96) 100%)',
+                'linear-gradient(180deg, rgba(20,34,40,0.25) 0%, rgba(20,34,40,0.86) 46%, rgba(20,34,40,0.96) 100%)',
             }}
           />
 
           <div className="absolute inset-0 flex items-end p-6 sm:items-center sm:p-10 lg:p-14">
-            <div className="max-w-[580px]">
+            <div className="max-w-[540px]">
               <img
                 src="/assets/audium/audium_icon.svg"
                 alt="Audium app icon"
@@ -119,11 +112,11 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
               />
               <h1
                 className="font-display font-bold leading-[1.08] tracking-[-0.025em] text-[#F6F5F1]"
-                style={{ fontSize: 'clamp(2.1rem, 4.2vw, 3.6rem)' }}
+                style={{ fontSize: 'clamp(2.1rem, 4.2vw, 3.5rem)' }}
               >
                 {AUDIUM_CONTENT.hero.headline}
               </h1>
-              <p className="mt-4 max-w-[49ch] text-[15px] leading-[1.6] text-[#DCE6EA] sm:mt-5 sm:text-[16.5px]">
+              <p className="mt-4 max-w-[45ch] text-[15px] leading-[1.6] text-[#E4ECEF] sm:mt-5 sm:text-[16.5px]">
                 {AUDIUM_CONTENT.hero.subheadline}
               </p>
 
@@ -138,7 +131,7 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
                 </a>
                 <a
                   href={AUDIUM_CONTENT.cta.secondaryHref}
-                  className="inline-flex min-h-[44px] shrink-0 items-center whitespace-nowrap rounded-[14px] border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-[#F6F5F1] backdrop-blur-sm transition-colors duration-150 hover:bg-white/20"
+                  className="inline-flex min-h-[44px] shrink-0 items-center whitespace-nowrap rounded-[14px] border border-white/30 bg-white/12 px-5 py-2.5 text-sm font-semibold text-[#F6F5F1] backdrop-blur-sm transition-colors duration-150 hover:bg-white/22"
                 >
                   {AUDIUM_CONTENT.cta.secondaryLabel}
                 </a>
@@ -148,33 +141,27 @@ export function HeroSection({ theme, onThemeChange }: HeroSectionProps) {
         </div>
       </div>
 
-      {/* Quiet metadata strip with unboxed typographic separators */}
+      {/* Quiet listener-friendly highlights strip */}
       <div
-        className="mt-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-b pb-6 text-[13.5px]"
+        className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 border-b pb-6 text-[13.5px]"
         style={{
           borderColor: 'var(--color-border)',
           color: 'var(--color-text-muted)',
         }}
       >
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-          <span>Android (minSdk 24–37)</span>
-          <span aria-hidden="true" className="opacity-50">
-            ·
-          </span>
-          <span>Android Auto compatible</span>
-          <span aria-hidden="true" className="opacity-50">
-            ·
-          </span>
-          <span>No account required</span>
-          <span aria-hidden="true" className="opacity-50">
-            ·
-          </span>
-          <span>OPML import &amp; export</span>
-        </div>
-
-        <p className="tabular-nums text-[13px]">
-          Previewing <span style={{ color: 'var(--color-text)' }}>{activeThemeMeta.surfaceLabel}</span> ({activeThemeMeta.bgHex})
-        </p>
+        <span>Made for Android</span>
+        <span aria-hidden="true" className="opacity-50">
+          ·
+        </span>
+        <span>Works with Android Auto</span>
+        <span aria-hidden="true" className="opacity-50">
+          ·
+        </span>
+        <span>No account needed</span>
+        <span aria-hidden="true" className="opacity-50">
+          ·
+        </span>
+        <span>Free of ads &amp; tracking</span>
       </div>
     </section>
   );

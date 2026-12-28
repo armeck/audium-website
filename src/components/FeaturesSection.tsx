@@ -28,7 +28,7 @@ export function FeaturesSection() {
           className="text-sm font-semibold"
           style={{ color: 'var(--color-primary)' }}
         >
-          Core capabilities
+          Why people enjoy Audium
         </p>
         <h2
           className="mt-2 font-display font-bold leading-[1.15] tracking-[-0.02em]"
@@ -37,7 +37,7 @@ export function FeaturesSection() {
             color: 'var(--color-text)',
           }}
         >
-          Built around calm focus, fast scanning, and real ownership.
+          Everything you need for calm, organized listening.
         </h2>
         <p
           className="mt-3 text-[16px] leading-[1.6]"
@@ -89,7 +89,7 @@ export function FeaturesSection() {
                 <span aria-hidden="true" style={{ color: 'var(--color-border)' }}>
                   /
                 </span>
-                <span style={{ color: 'var(--color-unread)' }}>Coral unread badges</span>
+                <span style={{ color: 'var(--color-unread)' }}>Clear unread counts</span>
               </div>
             ) : (
               <div className="mt-7">
@@ -97,7 +97,7 @@ export function FeaturesSection() {
                   viewBox="0 0 280 20"
                   className="h-5 w-full max-w-[260px]"
                   role="img"
-                  aria-label="Squiggly active playback progress indicator"
+                  aria-label="Wavy playback progress bar"
                 >
                   <path
                     d="M2 10 Q10 3, 18 10 T34 10 T50 10 T66 10 T82 10 T98 10 T114 10 T130 10 T146 10 T162 10"
@@ -154,7 +154,7 @@ export function FeaturesSection() {
         ))}
       </div>
 
-      {/* Interactive 5-tab navigation walkthrough */}
+      {/* Interactive 5-tab explorer */}
       <div
         className="mt-16 rounded-[24px] border p-6 sm:p-8 lg:p-10"
         style={{
@@ -168,25 +168,25 @@ export function FeaturesSection() {
               className="text-sm font-semibold"
               style={{ color: 'var(--color-primary)' }}
             >
-              Customizable bottom bar
+              Simple navigation
             </p>
             <h3
               className="mt-1.5 font-display text-[24px] font-bold tracking-[-0.015em]"
               style={{ color: 'var(--color-text)' }}
             >
-              Five views, arranged for your thumb.
+              Five screens, arranged for your thumb.
             </h3>
             <p
               className="mt-2 text-[15px] leading-[1.58]"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              Keep anywhere from 2 to 5 tabs visible in Settings and reorder them anytime. Tap a destination below to inspect what lives there.
+              Choose which tabs stay along the bottom and put them in the order you reach for most. Tap any view below to explore.
             </p>
           </div>
 
           <div
             role="tablist"
-            aria-label="Audium navigation tabs"
+            aria-label="Audium screens"
             className="flex flex-wrap gap-1.5 rounded-[16px] border p-1.5"
             style={{
               backgroundColor: 'var(--color-surface-container)',

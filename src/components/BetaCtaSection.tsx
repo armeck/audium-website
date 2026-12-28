@@ -25,7 +25,7 @@ export function BetaCtaSection() {
               referrerPolicy="no-referrer"
             />
             <span className="text-sm font-medium text-[#DCE6EA]">
-              Android · minSdk 24–37
+              Free for Android &amp; Android Auto
             </span>
           </div>
           <h2
@@ -35,7 +35,7 @@ export function BetaCtaSection() {
             {AUDIUM_CONTENT.tagline}
           </h2>
           <p className="mt-3 text-[15.5px] leading-[1.6] text-[#DCE6EA]">
-            Download the latest APK directly from GitHub Releases, or browse the source code and updates in the repository.
+            Grab the latest Android install file directly from GitHub, or stop by the project page to see what&apos;s new.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ export function BetaCtaSection() {
             style={{ backgroundColor: '#D94338' }}
           >
             <Download className="h-4 w-4" aria-hidden="true" />
-            <span>Download APK on GitHub</span>
+            <span>Download APK</span>
           </a>
 
           <a
@@ -57,7 +57,7 @@ export function BetaCtaSection() {
             rel="noopener noreferrer"
             className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[14px] border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-[#F6F5F1] transition-colors duration-150 hover:bg-white/20"
           >
-            <span>View Repository</span>
+            <span>Visit GitHub</span>
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>

@@ -8,7 +8,7 @@ export function PrivacyAndFaqSection() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-6 py-16 lg:px-8 lg:py-24">
-      {/* Privacy & Permissions Summary */}
+      {/* Privacy Summary */}
       <section id="privacy" className="grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-5">
           <div
@@ -27,27 +27,27 @@ export function PrivacyAndFaqSection() {
               color: 'var(--color-text)',
             }}
           >
-            Private by design, with minimal permissions.
+            Your listening stays yours.
           </h2>
           <p
             className="mt-3 text-[15.5px] leading-[1.62]"
             style={{ color: 'var(--color-text-muted)' }}
           >
-            Audium runs entirely on your device. No sign-up wall, no analytics trackers, no ad SDKs, and no broad storage, microphone, or location access.
+            Everything lives privately on your phone. No accounts to juggle, no ads interrupting your day, and no tracking of what you play.
           </p>
 
           <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-5 border-t pt-6" style={{ borderColor: 'var(--color-border)' }}>
             <div>
               <dt className="text-xs font-medium" style={{ color: 'var(--color-text-muted)' }}>
-                Account required
+                Account needed
               </dt>
               <dd className="mt-1 font-display text-[17px] font-semibold" style={{ color: 'var(--color-text)' }}>
-                No
+                Never
               </dd>
             </div>
             <div>
               <dt className="text-xs font-medium" style={{ color: 'var(--color-text-muted)' }}>
-                Tracking or ads
+                Ads or tracking
               </dt>
               <dd className="mt-1 font-display text-[17px] font-semibold" style={{ color: 'var(--color-text)' }}>
                 None
@@ -55,10 +55,10 @@ export function PrivacyAndFaqSection() {
             </div>
             <div>
               <dt className="text-xs font-medium" style={{ color: 'var(--color-text-muted)' }}>
-                Broad storage access
+                Files &amp; photos
               </dt>
               <dd className="mt-1 font-display text-[17px] font-semibold" style={{ color: 'var(--color-text)' }}>
-                Not requested
+                Not accessed
               </dd>
             </div>
             <div>
@@ -66,7 +66,7 @@ export function PrivacyAndFaqSection() {
                 Mic or location
               </dt>
               <dd className="mt-1 font-display text-[17px] font-semibold" style={{ color: 'var(--color-text)' }}>
-                Not requested
+                Never used
               </dd>
             </div>
           </dl>
@@ -84,13 +84,13 @@ export function PrivacyAndFaqSection() {
               className="font-display text-[19px] font-semibold"
               style={{ color: 'var(--color-text)' }}
             >
-              Android permissions requested
+              Only the basics your phone needs
             </h3>
             <p
               className="mt-1.5 text-[14px]"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              Every permission maps directly to core podcast playback.
+              Audium asks for just three everyday permissions to play podcasts reliably.
             </p>
 
             <ul className="mt-6 divide-y" style={{ borderColor: 'var(--color-border)' }}>
@@ -108,13 +108,13 @@ export function PrivacyAndFaqSection() {
                     />
                     <div>
                       <p
-                        className="text-[13.5px] font-semibold tracking-tight"
+                        className="text-[14.5px] font-semibold"
                         style={{ color: 'var(--color-text)' }}
                       >
                         {permission.name}
                       </p>
                       <p
-                        className="mt-0.5 text-[14px] leading-[1.5]"
+                        className="mt-0.5 text-[14px] leading-[1.55]"
                         style={{ color: 'var(--color-text-muted)' }}
                       >
                         {permission.purpose}
@@ -133,10 +133,10 @@ export function PrivacyAndFaqSection() {
               }}
             >
               <span>
-                OPML: <strong className="font-medium" style={{ color: 'var(--color-text)' }}>{specs.opmlSupport}</strong>
+                Library transfer: <strong className="font-medium" style={{ color: 'var(--color-text)' }}>{specs.opmlSupport}</strong>
               </span>
               <span className="shrink-0">
-                Auto: <strong className="font-medium" style={{ color: 'var(--color-text)' }}>Media3 MediaLibraryService</strong>
+                In the car: <strong className="font-medium" style={{ color: 'var(--color-text)' }}>{specs.androidAuto}</strong>
               </span>
             </div>
           </div>
@@ -170,7 +170,7 @@ export function PrivacyAndFaqSection() {
             className="mt-3 text-[15px] leading-[1.6]"
             style={{ color: 'var(--color-text-muted)' }}
           >
-            Quick answers about local data, OPML migration, private feeds, Android Auto, and OLED theming.
+            Quick answers about privacy, moving your shows over, private podcasts, and driving with Audium.
           </p>
         </div>
 
