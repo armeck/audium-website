@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512" role="img" aria-label="Audium app icon">
+  <rect x="0" y="0" width="108" height="108" rx="24" fill="#2F586A"/>
+  <!-- Concentric coral broadcast waves -->
+  <path d="M40.2 35.8 A19.8 19.8 0 0 1 67.8 35.8" fill="none" stroke="#F15D51" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M44.6 40.4 A13.3 13.3 0 0 1 63.4 40.4" fill="none" stroke="#F15D51" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M49.1 45.0 A7.0 7.0 0 0 1 58.9 45.0" fill="none" stroke="#F15D51" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Rear peeking folder tab -->
+  <path d="M51.8 50.8 L68.8 50.8 Q72.0 50.8 72.0 54.0 L72.0 55.6 L54.6 55.6 Q52.8 55.6 51.6 54.0 L50.4 51.5 Q51.0 50.8 51.8 50.8 Z" fill="#EDECE8" opacity="0.92"/>
+  <!-- Front stacked folder body -->
+  <path d="M36.5 50.5 L45.6 50.5 Q47.4 50.5 48.6 51.9 L51.8 55.8 Q52.9 57.1 54.6 57.1 L71.5 57.1 Q75.0 57.1 75.0 60.6 L75.0 75.5 Q75.0 79.0 71.5 79.0 L36.5 79.0 Q33.0 79.0 33.0 75.5 L33.0 54.0 Q33.0 50.5 36.5 50.5 Z" fill="#EDECE8"/>
+</svg>

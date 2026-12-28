@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audium — Podcasts organized your way</title>
+    <meta
+      name="description"
+      content="A calm, clutter-free Android podcast player built around custom color-coded topic folders, offline listening, and native Android Auto support."
+    />
+    <meta property="og:title" content="Audium — Podcasts organized your way" />
+    <meta
+      property="og:description"
+      content="Group your favorite shows into custom color-coded topics, pick up where you left off with a clean Home feed, and bring every queue straight to your car."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/audium/audium_hero_banner.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Audium — Podcasts organized your way" />
+    <meta
+      name="twitter:description"
+      content="A calm, clutter-free Android podcast player built around custom color-coded topic folders, offline listening, and native Android Auto support."
+    />
+    <link rel="icon" type="image/svg+xml" href="/assets/audium/audium_icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('audium-theme');
+          var theme =
+            saved === 'light' || saved === 'dark' || saved === 'true-black'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

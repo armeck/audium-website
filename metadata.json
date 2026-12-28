@@ -1,0 +1,6 @@
+{
+  "name": "Audium",
+  "description": "Podcasts organized your way — from desk to dashboard. A calm, clutter-free Android podcast player built around custom color-coded topic folders, offline listening, and native Android Auto support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
